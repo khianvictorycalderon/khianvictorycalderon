@@ -1,7 +1,7 @@
 # Hello, I'm Khian Victory👋
 
 <p align="center">
-  I specialize in web development.
+  I specialize in web development and currently studying machine learning.
 </p>
 
 <p align="center">
